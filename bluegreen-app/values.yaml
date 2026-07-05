@@ -1,16 +1,11 @@
 image:
-  repository: yourdockerhub/app
-  tag: v1
+  repository: bhagyash654/bluegreen
 
 replicaCount: 2
 
-version: blue
-
 service:
-  name: bluegreen-app
-  type: LoadBalancer
+  type: ClusterIP
   port: 80
 
-ingress:
-  enabled: true
-  host: app.example.com
+activeColor: green
+
